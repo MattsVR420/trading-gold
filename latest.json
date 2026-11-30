@@ -1,7 +1,7 @@
 {
   "XAUUSD": {
-    "tijdstip": "2026-11-30 05:34",
-    "prijs": 3683,
+    "tijdstip": "2026-11-30 05:41",
+    "prijs": 3691,
     "beslissing": "WACHT",
     "score": 0,
     "entry": null,
@@ -24,13 +24,13 @@
       "61.8": 3933.0,
       "78.6": 3710.0
     },
-    "chart": "charts/XAUUSD/2026-11-30_0534_XAUUSD.png",
+    "chart": "charts/XAUUSD/2026-11-30_0541_XAUUSD.png",
     "manipulatie": null,
     "manip_level": null,
     "reversal_confirmed": false,
     "entry_confirmed": false,
     "correlatie_label": "DXY",
-    "correlatie_trend": "BULLISH",
+    "correlatie_trend": "BEARISH",
     "correlatie_ok": false,
     "liq_highs": [
       3704.0,
@@ -38,9 +38,15 @@
     ],
     "liq_lows": [
       3454.0,
-      3686.0
+      3678.0
     ],
     "history": [
+      {
+        "tijdstip": "2026-11-30 05:41",
+        "prijs": 3691,
+        "beslissing": "WACHT",
+        "score": 0
+      },
       {
         "tijdstip": "2026-11-30 05:34",
         "prijs": 3683,
@@ -154,15 +160,9 @@
         "prijs": 3692,
         "beslissing": "WACHT",
         "score": 2
-      },
-      {
-        "tijdstip": "2026-11-30 03:31",
-        "prijs": 3701,
-        "beslissing": "WACHT",
-        "score": 2
       }
     ]
   },
   "last_wa_sent": "2026-11-30T05:28:23.407150+00:00",
-  "tijdstip": "2026-11-30 05:34"
+  "tijdstip": "2026-11-30 05:41"
 }
