@@ -1,12 +1,12 @@
 {
   "XAUUSD": {
-    "tijdstip": "2026-12-01 15:26",
-    "prijs": 3641,
+    "tijdstip": "2026-12-01 15:33",
+    "prijs": 3640,
     "beslissing": "SHORT",
     "score": -8,
-    "entry": 3641,
+    "entry": 3640,
     "sl": 3682,
-    "tp1": 3580,
+    "tp1": 3577,
     "tp2": 3613,
     "weekly_trend": "BEARISH",
     "daily_trend": "BEARISH",
@@ -24,7 +24,7 @@
       "61.8": 3933.0,
       "78.6": 3710.0
     },
-    "chart": "charts/XAUUSD/2026-12-01_1526_XAUUSD.png",
+    "chart": "charts/XAUUSD/2026-12-01_1533_XAUUSD.png",
     "manipulatie": "BEARISH",
     "manip_level": 3677.0,
     "reversal_confirmed": true,
@@ -40,11 +40,17 @@
     ],
     "liq_lows": [
       3613.0,
-      3637.0,
+      3632.0,
       3650.0,
       3667.0
     ],
     "history": [
+      {
+        "tijdstip": "2026-12-01 15:33",
+        "prijs": 3640,
+        "beslissing": "SHORT",
+        "score": -8
+      },
       {
         "tijdstip": "2026-12-01 15:26",
         "prijs": 3641,
@@ -158,15 +164,9 @@
         "prijs": 3688,
         "beslissing": "WACHT",
         "score": 4
-      },
-      {
-        "tijdstip": "2026-12-01 13:15",
-        "prijs": 3691,
-        "beslissing": "WACHT",
-        "score": 2
       }
     ]
   },
-  "last_wa_sent": "2026-12-01T15:26:54.206277+00:00",
-  "tijdstip": "2026-12-01 15:26"
+  "last_wa_sent": "2026-12-01T15:33:47.285734+00:00",
+  "tijdstip": "2026-12-01 15:33"
 }
