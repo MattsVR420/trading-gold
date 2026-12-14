@@ -1,7 +1,7 @@
 {
   "XAUUSD": {
-    "tijdstip": "2026-12-14 07:43",
-    "prijs": 3707,
+    "tijdstip": "2026-12-14 07:50",
+    "prijs": 3706,
     "beslissing": "WACHT",
     "score": 0,
     "entry": null,
@@ -24,7 +24,7 @@
       "61.8": 3933.0,
       "78.6": 3710.0
     },
-    "chart": "charts/XAUUSD/2026-12-14_0743_XAUUSD.png",
+    "chart": "charts/XAUUSD/2026-12-14_0750_XAUUSD.png",
     "manipulatie": null,
     "manip_level": null,
     "reversal_confirmed": false,
@@ -43,6 +43,12 @@
       3721.0
     ],
     "history": [
+      {
+        "tijdstip": "2026-12-14 07:50",
+        "prijs": 3706,
+        "beslissing": "WACHT",
+        "score": 0
+      },
       {
         "tijdstip": "2026-12-14 07:43",
         "prijs": 3707,
@@ -156,15 +162,9 @@
         "prijs": 3707,
         "beslissing": "WACHT",
         "score": -4
-      },
-      {
-        "tijdstip": "2026-12-14 05:46",
-        "prijs": 3710,
-        "beslissing": "WACHT",
-        "score": -2
       }
     ]
   },
   "last_wa_sent": "2026-12-14T07:43:55.973308+00:00",
-  "tijdstip": "2026-12-14 07:43"
+  "tijdstip": "2026-12-14 07:50"
 }
